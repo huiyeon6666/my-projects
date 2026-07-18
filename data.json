@@ -1,0 +1,30 @@
+{
+    "profile": {
+        "name": "vahin",
+        "branch": "cse",
+        "year": "2",
+        "skills": [
+            "python",
+            "sql"
+        ]
+    },
+    "coding": [
+        {
+            "platform": "leetcode",
+            "topic": "arrays",
+            "solved": 10
+        }
+    ],
+    "tasks": [
+        {
+            "task": "learn oops concept",
+            "deadline": "25-07-2026",
+            "completed": true
+        },
+        {
+            "task": "learn dsa",
+            "deadline": "28-12-2026",
+            "completed": true
+        }
+    ]
+}
